@@ -1,0 +1,12 @@
+{
+  "name": "Lizard",
+  "short_name": "Lizard",
+  "id": "com.kingscutsproductions.lizardbutton",
+  "description": "",
+  "orientation": "portrait",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
